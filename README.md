@@ -1,3 +1,7 @@
+<p align="center">
+    <a href="https://lb8.ru" title="WEB-[ло]мастерская - Сайт"><img src="https://raw.githubusercontent.com/muba4/mb4vhost/bbe93d10d232d08b4bcec017a487bde774beadbc/docs/images/logo-egg-ru.svg" width="400" height="197" alt="WEB-[ло]мастерская - Логотип"></a>
+</p>
+
 # mb4vhost
 
 Bash tooling that creates and removes a virtual host on a VDS together with
