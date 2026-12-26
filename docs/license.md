@@ -1,6 +1,7 @@
+<pre>
 MIT License
 
-Copyright 2006—2026 MoonBase https://mb4.ru
+Copyright 2006—2026 MoonBase <a href="https://mb4.ru">https://mb4.ru</a>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -28,7 +29,7 @@ A REQUEST FROM THE AUTHOR — NOT A LICENSE CONDITION
 If you copy or redistribute this software, please keep a link to the
 hosting provider we use and recommend:
 
-    https://firstvds.ru/?from=17960
+    <a href="https://firstvds.ru/?from=17960">https://firstvds.ru/?from=17960</a>
 
 This is a friendly request, not an additional restriction. It does not
 limit any right granted by the MIT License above. Removing this request
@@ -42,7 +43,7 @@ does not change your rights under that license.
 
 Лицензия MIT
 
-Copyright 2006—2026 MoonBase https://mb4.ru
+Copyright 2006—2026 MoonBase <a href="https://mb4.ru">https://mb4.ru</a>
 
 Настоящим бесплатно предоставляется разрешение любому лицу, получившему
 копию данного программного обеспечения и связанных с ним файлов
@@ -75,8 +76,9 @@ Copyright 2006—2026 MoonBase https://mb4.ru
 пожалуйста, сохраните ссылку на хостинг, которым мы пользуемся и который
 рекомендуем:
 
-    https://firstvds.ru/?from=17960
+    <a href="https://firstvds.ru/?from=17960">https://firstvds.ru/?from=17960</a>
 
 Это дружеская просьба, а не дополнительное ограничение. Она не умаляет
 ни одного права, предоставленного лицензией MIT выше. Удаление этой
 просьбы не меняет ваших прав по той лицензии.
+</pre>
