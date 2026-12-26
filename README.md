@@ -34,7 +34,7 @@ the project page: https://lb8.ru/projects/23
 
 License: MIT. A request from the author — please keep the link to the hosting
 provider we use and recommend: https://firstvds.ru/?from=17960
-It is a request, not a license condition.
+It is a request, not a license condition. Full text with Russian translation: docs/license.md.
 
 ---
 
@@ -101,7 +101,7 @@ https://firstvds.ru/?from=17960
 
 ### Лицензия
 
-MIT. Полный текст — в файле `LICENSE`.
+MIT. Канонический текст — в файле `LICENSE`. Полный текст с русским переводом и просьбой автора — в `docs/license.md`.
 
 ### Ссылки
 
