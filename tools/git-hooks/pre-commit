@@ -1,0 +1,19 @@
+#!/bin/bash
+# Перехватчик перед коммитом.
+# Останавливает коммит, если в индексе есть файлы, исключённые .gitignore.
+# Правила не дублируются: источник истины — .gitignore.
+set -euo pipefail
+
+blocked=0
+while IFS= read -r path; do
+  if git check-ignore -q --no-index -- "$path"; then
+    printf 'Отклонено правилом исключения: %s\n' "$path" >&2
+    blocked=1
+  fi
+done < <(git diff --cached --name-only --diff-filter=ACMR)
+
+if [ "$blocked" -ne 0 ]; then
+  printf 'Коммит остановлен: в индексе исключённые файлы.\n' >&2
+  printf 'Уберите их из индекса: git rm --cached ИМЯ_ФАЙЛА\n' >&2
+  exit 1
+fi
