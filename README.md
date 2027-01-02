@@ -26,8 +26,9 @@ it prepares the infrastructure around it:
 Configurations are provided for static sites (HTML+CSS+JS), Joomla, WordPress
 and Laravel. The list is extensible.
 
-Scope boundary: infrastructure only. Your application code and its `.env`
-file are out of scope.
+Scope boundary: infrastructure only. Your application code and its `.env` file are out of scope.
+
+Target environment: a fresh VDS. Installing on an already configured server is at your own risk: matching its templates and naming rules is not guaranteed.
 
 The interface and the full documentation are in Russian. This English section
 is a short overview.
@@ -76,6 +77,16 @@ It is a request, not a license condition. Full text with Russian translation: [d
 ### Где разрабатывается и проверяется
 
 Debian 12. Поддержка других дистрибутивов не заявлена.
+
+## Целевая среда и ответственность
+
+Продукт рассчитан на новый VDS: он поднимает всё нужное для работы сайтов, а его шаблоны и правила именования изначально рабочие. При создании виртуального хоста средствами продукта права заданы, и каждому хосту соответствует свой системный пользователь и группа.
+
+Установка на уже настроенный сервер допускается и выполняется на риск пользователя. Совпадение такой среды с шаблонами и правилами продукта не гарантируется: ответственность за расхождения несёт тот, кто устанавливает продукт, а не его разработчики.
+
+Расхождения при этом не скрываются. Продукт показывает их и разъясняет, что потребуется изменить; пути к каталогам сайта и унаследованные имена он принудительно не меняет — их смена затрагивает код и настройки вашего приложения.
+
+Этот раздел описывает область, в которой продукт проверяется, и не ограничивает прав, предоставленных лицензией MIT.
 
 ### Разделы документации
 
